@@ -1,9 +1,9 @@
 # leetcode-python
 
-Setup: `python -m venv .venv && .venv/bin/pip install pytest`
+Requires [uv](https://docs.astral.sh/uv/).
 
 New problem: `./new.sh 1 two-sum`
 
-Test all: `.venv/bin/pytest`
+Test all: `uv run pytest`
 
-Test one: `.venv/bin/pytest problems/p0001_two_sum`
+Test one: `uv run pytest problems/p0001_two_sum`
